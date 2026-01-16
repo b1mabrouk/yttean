@@ -1,0 +1,7 @@
+{
+  "name": "Translate-AI: YouTube to Arabic SRT",
+  "description": "A sophisticated AI-powered tool that transcribes and translates video/audio content into perfect Arabic SRT subtitles.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
